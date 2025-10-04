@@ -1,0 +1,472 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "Publication",
+      "title": "UPDATED MODEL OF RADAR BACKSCATTER FOR ROUGH LUNAR CRATERS",
+      "year": 1995,
+      "doi": NaN,
+      "summary": "Revised radar scattering model for lunar craters using new data; validated on 61 young rough craters with Arecibo images.",
+      "document_type": "Report",
+      "id": "PUB_1"
+    },
+    {
+      "type": "Author",
+      "name": "[",
+      "id": "AUTH_["
+    },
+    {
+      "type": "Author",
+      "name": "'",
+      "id": "AUTH_'"
+    },
+    {
+      "type": "Author",
+      "name": "T",
+      "id": "AUTH_T"
+    },
+    {
+      "type": "Author",
+      "name": "h",
+      "id": "AUTH_h"
+    },
+    {
+      "type": "Author",
+      "name": "o",
+      "id": "AUTH_o"
+    },
+    {
+      "type": "Author",
+      "name": "m",
+      "id": "AUTH_m"
+    },
+    {
+      "type": "Author",
+      "name": "a",
+      "id": "AUTH_a"
+    },
+    {
+      "type": "Author",
+      "name": "s",
+      "id": "AUTH_s"
+    },
+    {
+      "type": "Author",
+      "name": " ",
+      "id": "AUTH__"
+    },
+    {
+      "type": "Author",
+      "name": "W",
+      "id": "AUTH_W"
+    },
+    {
+      "type": "Author",
+      "name": ".",
+      "id": "AUTH_."
+    },
+    {
+      "type": "Author",
+      "name": "p",
+      "id": "AUTH_p"
+    },
+    {
+      "type": "Author",
+      "name": "n",
+      "id": "AUTH_n"
+    },
+    {
+      "type": "Author",
+      "name": ",",
+      "id": "AUTH_,"
+    },
+    {
+      "type": "Author",
+      "name": "E",
+      "id": "AUTH_E"
+    },
+    {
+      "type": "Author",
+      "name": "u",
+      "id": "AUTH_u"
+    },
+    {
+      "type": "Author",
+      "name": "g",
+      "id": "AUTH_g"
+    },
+    {
+      "type": "Author",
+      "name": "e",
+      "id": "AUTH_e"
+    },
+    {
+      "type": "Author",
+      "name": "A",
+      "id": "AUTH_A"
+    },
+    {
+      "type": "Author",
+      "name": "U",
+      "id": "AUTH_U"
+    },
+    {
+      "type": "Author",
+      "name": "t",
+      "id": "AUTH_t"
+    },
+    {
+      "type": "Author",
+      "name": "i",
+      "id": "AUTH_i"
+    },
+    {
+      "type": "Author",
+      "name": "v",
+      "id": "AUTH_v"
+    },
+    {
+      "type": "Author",
+      "name": "]",
+      "id": "AUTH_]"
+    },
+    {
+      "type": "Mission",
+      "name": "Moon",
+      "id": "MISSION_Moon"
+    },
+    {
+      "type": "Instrument",
+      "name": "ROUGH",
+      "id": "INST_ROUGH"
+    },
+    {
+      "type": "Instrument",
+      "name": "RADAR",
+      "id": "INST_RADAR"
+    },
+    {
+      "type": "Instrument",
+      "name": "MODEL",
+      "id": "INST_MODEL"
+    },
+    {
+      "type": "Instrument",
+      "name": "OF",
+      "id": "INST_OF"
+    },
+    {
+      "type": "Instrument",
+      "name": "LUNAR",
+      "id": "INST_LUNAR"
+    },
+    {
+      "type": "Instrument",
+      "name": "FOR",
+      "id": "INST_FOR"
+    },
+    {
+      "type": "Publication",
+      "title": "SIM PlanetQuest",
+      "year": 2005,
+      "doi": NaN,
+      "summary": "Proposed mission using optical interferometry to detect Earth-sized exoplanets, measure stellar positions to 1 microarcsecond, and study galactic/extragalactic mass distribution.",
+      "document_type": "Meeting Paper",
+      "id": "PUB_2"
+    },
+    {
+      "type": "Author",
+      "name": "d",
+      "id": "AUTH_d"
+    },
+    {
+      "type": "Author",
+      "name": "b",
+      "id": "AUTH_b"
+    },
+    {
+      "type": "Author",
+      "name": "r",
+      "id": "AUTH_r"
+    },
+    {
+      "type": "Author",
+      "name": "S",
+      "id": "AUTH_S"
+    },
+    {
+      "type": "Author",
+      "name": "J",
+      "id": "AUTH_J"
+    },
+    {
+      "type": "Mission",
+      "name": "Exoplanets / Milky Way",
+      "id": "MISSION_Exoplanets_/_Milky_Way"
+    },
+    {
+      "type": "Instrument",
+      "name": "SIM",
+      "id": "INST_SIM"
+    }
+  ],
+  "links": [
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_["
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_'"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_T"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_h"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_o"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_m"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_a"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_s"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH__"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_W"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_."
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_p"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_n"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_,"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_E"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_u"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_g"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_e"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_A"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_U"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_t"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_i"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_v"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_1",
+      "target": "AUTH_]"
+    },
+    {
+      "rel": "is_part_of",
+      "source": "PUB_1",
+      "target": "MISSION_Moon"
+    },
+    {
+      "rel": "uses_instrument",
+      "source": "PUB_1",
+      "target": "INST_ROUGH"
+    },
+    {
+      "rel": "uses_instrument",
+      "source": "PUB_1",
+      "target": "INST_RADAR"
+    },
+    {
+      "rel": "uses_instrument",
+      "source": "PUB_1",
+      "target": "INST_MODEL"
+    },
+    {
+      "rel": "uses_instrument",
+      "source": "PUB_1",
+      "target": "INST_OF"
+    },
+    {
+      "rel": "uses_instrument",
+      "source": "PUB_1",
+      "target": "INST_LUNAR"
+    },
+    {
+      "rel": "uses_instrument",
+      "source": "PUB_1",
+      "target": "INST_FOR"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_[",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_'",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_h",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH__",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_.",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_p",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_n",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_,",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_E",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_g",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_e",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_t",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "AUTH_]",
+      "target": "PUB_2"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_2",
+      "target": "AUTH_d"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_2",
+      "target": "AUTH_b"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_2",
+      "target": "AUTH_r"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_2",
+      "target": "AUTH_S"
+    },
+    {
+      "rel": "written_by",
+      "source": "PUB_2",
+      "target": "AUTH_J"
+    },
+    {
+      "rel": "is_part_of",
+      "source": "PUB_2",
+      "target": "MISSION_Exoplanets_/_Milky_Way"
+    },
+    {
+      "rel": "uses_instrument",
+      "source": "PUB_2",
+      "target": "INST_SIM"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id":1,
+    "title":"UPDATED MODEL OF RADAR BACKSCATTER FOR ROUGH LUNAR CRATERS",
+    "year":1995,
+    "authors":"Thomas W. Thompson; Eugene A. Ustinov",
+    "document_type":"Report",
+    "mission":"Moon",
+    "summary":"Revised radar scattering model for lunar craters using new data; validated on 61 young rough craters with Arecibo images.",
+    "authors_list":[
+      "Thomas W. Thompson",
+      "Eugene A. Ustinov"
+    ],
+    "node_id":"PUB_1",
+    "doi":null
+  },
+  {
+    "id":2,
+    "title":"SIM PlanetQuest",
+    "year":2005,
+    "authors":"Edberg, Stephen J.",
+    "document_type":"Meeting Paper",
+    "mission":"Exoplanets \/ Milky Way",
+    "summary":"Proposed mission using optical interferometry to detect Earth-sized exoplanets, measure stellar positions to 1 microarcsecond, and study galactic\/extragalactic mass distribution.",
+    "authors_list":[
+      "Edberg",
+      "Stephen J."
+    ],
+    "node_id":"PUB_2",
+    "doi":null
+  }
+]

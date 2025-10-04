@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="rel" attr.type="string" />
+  <key id="d6" for="node" attr.name="name" attr.type="string" />
+  <key id="d5" for="node" attr.name="document_type" attr.type="string" />
+  <key id="d4" for="node" attr.name="summary" attr.type="string" />
+  <key id="d3" for="node" attr.name="doi" attr.type="double" />
+  <key id="d2" for="node" attr.name="year" attr.type="long" />
+  <key id="d1" for="node" attr.name="title" attr.type="string" />
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="PUB_1">
+      <data key="d0">Publication</data>
+      <data key="d1">UPDATED MODEL OF RADAR BACKSCATTER FOR ROUGH LUNAR CRATERS</data>
+      <data key="d2">1995</data>
+      <data key="d3">nan</data>
+      <data key="d4">Revised radar scattering model for lunar craters using new data; validated on 61 young rough craters with Arecibo images.</data>
+      <data key="d5">Report</data>
+    </node>
+    <node id="AUTH_[">
+      <data key="d0">Author</data>
+      <data key="d6">[</data>
+    </node>
+    <node id="AUTH_'">
+      <data key="d0">Author</data>
+      <data key="d6">'</data>
+    </node>
+    <node id="AUTH_T">
+      <data key="d0">Author</data>
+      <data key="d6">T</data>
+    </node>
+    <node id="AUTH_h">
+      <data key="d0">Author</data>
+      <data key="d6">h</data>
+    </node>
+    <node id="AUTH_o">
+      <data key="d0">Author</data>
+      <data key="d6">o</data>
+    </node>
+    <node id="AUTH_m">
+      <data key="d0">Author</data>
+      <data key="d6">m</data>
+    </node>
+    <node id="AUTH_a">
+      <data key="d0">Author</data>
+      <data key="d6">a</data>
+    </node>
+    <node id="AUTH_s">
+      <data key="d0">Author</data>
+      <data key="d6">s</data>
+    </node>
+    <node id="AUTH__">
+      <data key="d0">Author</data>
+      <data key="d6"> </data>
+    </node>
+    <node id="AUTH_W">
+      <data key="d0">Author</data>
+      <data key="d6">W</data>
+    </node>
+    <node id="AUTH_.">
+      <data key="d0">Author</data>
+      <data key="d6">.</data>
+    </node>
+    <node id="AUTH_p">
+      <data key="d0">Author</data>
+      <data key="d6">p</data>
+    </node>
+    <node id="AUTH_n">
+      <data key="d0">Author</data>
+      <data key="d6">n</data>
+    </node>
+    <node id="AUTH_,">
+      <data key="d0">Author</data>
+      <data key="d6">,</data>
+    </node>
+    <node id="AUTH_E">
+      <data key="d0">Author</data>
+      <data key="d6">E</data>
+    </node>
+    <node id="AUTH_u">
+      <data key="d0">Author</data>
+      <data key="d6">u</data>
+    </node>
+    <node id="AUTH_g">
+      <data key="d0">Author</data>
+      <data key="d6">g</data>
+    </node>
+    <node id="AUTH_e">
+      <data key="d0">Author</data>
+      <data key="d6">e</data>
+    </node>
+    <node id="AUTH_A">
+      <data key="d0">Author</data>
+      <data key="d6">A</data>
+    </node>
+    <node id="AUTH_U">
+      <data key="d0">Author</data>
+      <data key="d6">U</data>
+    </node>
+    <node id="AUTH_t">
+      <data key="d0">Author</data>
+      <data key="d6">t</data>
+    </node>
+    <node id="AUTH_i">
+      <data key="d0">Author</data>
+      <data key="d6">i</data>
+    </node>
+    <node id="AUTH_v">
+      <data key="d0">Author</data>
+      <data key="d6">v</data>
+    </node>
+    <node id="AUTH_]">
+      <data key="d0">Author</data>
+      <data key="d6">]</data>
+    </node>
+    <node id="MISSION_Moon">
+      <data key="d0">Mission</data>
+      <data key="d6">Moon</data>
+    </node>
+    <node id="INST_ROUGH">
+      <data key="d0">Instrument</data>
+      <data key="d6">ROUGH</data>
+    </node>
+    <node id="INST_RADAR">
+      <data key="d0">Instrument</data>
+      <data key="d6">RADAR</data>
+    </node>
+    <node id="INST_MODEL">
+      <data key="d0">Instrument</data>
+      <data key="d6">MODEL</data>
+    </node>
+    <node id="INST_OF">
+      <data key="d0">Instrument</data>
+      <data key="d6">OF</data>
+    </node>
+    <node id="INST_LUNAR">
+      <data key="d0">Instrument</data>
+      <data key="d6">LUNAR</data>
+    </node>
+    <node id="INST_FOR">
+      <data key="d0">Instrument</data>
+      <data key="d6">FOR</data>
+    </node>
+    <node id="PUB_2">
+      <data key="d0">Publication</data>
+      <data key="d1">SIM PlanetQuest</data>
+      <data key="d2">2005</data>
+      <data key="d3">nan</data>
+      <data key="d4">Proposed mission using optical interferometry to detect Earth-sized exoplanets, measure stellar positions to 1 microarcsecond, and study galactic/extragalactic mass distribution.</data>
+      <data key="d5">Meeting Paper</data>
+    </node>
+    <node id="AUTH_d">
+      <data key="d0">Author</data>
+      <data key="d6">d</data>
+    </node>
+    <node id="AUTH_b">
+      <data key="d0">Author</data>
+      <data key="d6">b</data>
+    </node>
+    <node id="AUTH_r">
+      <data key="d0">Author</data>
+      <data key="d6">r</data>
+    </node>
+    <node id="AUTH_S">
+      <data key="d0">Author</data>
+      <data key="d6">S</data>
+    </node>
+    <node id="AUTH_J">
+      <data key="d0">Author</data>
+      <data key="d6">J</data>
+    </node>
+    <node id="MISSION_Exoplanets_/_Milky_Way">
+      <data key="d0">Mission</data>
+      <data key="d6">Exoplanets / Milky Way</data>
+    </node>
+    <node id="INST_SIM">
+      <data key="d0">Instrument</data>
+      <data key="d6">SIM</data>
+    </node>
+    <edge source="PUB_1" target="AUTH_[">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_'">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_T">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_h">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_o">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_m">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_a">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_s">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH__">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_W">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_.">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_p">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_n">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_,">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_E">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_u">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_g">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_e">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_A">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_U">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_t">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_i">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_v">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="AUTH_]">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_1" target="MISSION_Moon">
+      <data key="d7">is_part_of</data>
+    </edge>
+    <edge source="PUB_1" target="INST_ROUGH">
+      <data key="d7">uses_instrument</data>
+    </edge>
+    <edge source="PUB_1" target="INST_RADAR">
+      <data key="d7">uses_instrument</data>
+    </edge>
+    <edge source="PUB_1" target="INST_MODEL">
+      <data key="d7">uses_instrument</data>
+    </edge>
+    <edge source="PUB_1" target="INST_OF">
+      <data key="d7">uses_instrument</data>
+    </edge>
+    <edge source="PUB_1" target="INST_LUNAR">
+      <data key="d7">uses_instrument</data>
+    </edge>
+    <edge source="PUB_1" target="INST_FOR">
+      <data key="d7">uses_instrument</data>
+    </edge>
+    <edge source="AUTH_[" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_'" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_h" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH__" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_." target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_p" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_n" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_," target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_E" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_g" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_e" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_t" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="AUTH_]" target="PUB_2">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_2" target="AUTH_d">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_2" target="AUTH_b">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_2" target="AUTH_r">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_2" target="AUTH_S">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_2" target="AUTH_J">
+      <data key="d7">written_by</data>
+    </edge>
+    <edge source="PUB_2" target="MISSION_Exoplanets_/_Milky_Way">
+      <data key="d7">is_part_of</data>
+    </edge>
+    <edge source="PUB_2" target="INST_SIM">
+      <data key="d7">uses_instrument</data>
+    </edge>
+  </graph>
+</graphml>

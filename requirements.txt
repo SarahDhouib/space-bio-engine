@@ -1,0 +1,13 @@
+pandas
+spacy
+networkx
+pyvis
+streamlit
+neo4j
+python-dotenv
+rdflib
+transformers
+sentence-transformers
+torch
+tqdm
+uvicorn
